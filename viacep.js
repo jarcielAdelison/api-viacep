@@ -1,5 +1,5 @@
 function buscarCEP(cep,callback){
-    const url = `https://viacep.com.br/ws/${cep}/jason`;
+    const url = `https://viacep.com.br/ws/${cep}/json`;
 
     fetch(url)
     .then(resposta => resposta.json())
